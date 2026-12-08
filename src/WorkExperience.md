@@ -18,15 +18,62 @@ Hoofddorp, Netherlands · 2025 DEC - PRESENT
 - RADIUS
 - Python
 
+Member of a platform team that deploys complete infrastructure environments automatically for a mission-critical,
+high-security environment. Each environment is defined in NetBox and deployed with Argo Workflows, Ansible and
+Helm on Juniper networking, Nutanix and Kubernetes. Within this platform I am responsible for the two RADIUS
+implementations and the time servers (clocks), working closely with the engineers who design the network and its
+automation. I am also partly responsible for the internal network, which runs on Juniper SRX and EX.
+
+- Built the RADIUS service on FreeRADIUS and Kubernetes that handles administrator authentication, authorisation
+  and accounting for the network devices, with OpenLDAP as identity backend, role-based access, RadSec and
+  vendor-specific policies for Juniper, Cisco and Aruba.
+- Delivered this service as a hardened container image and Helm chart: minimal base image, CVE remediation, pinned
+  dependencies, restricted pod security, secrets from OpenBao and automated tests in the GitLab CI/CD pipeline.
+- Developed an Ansible collection that fully configures GPS time servers through their REST API and SSH: NTP with
+  authentication, BGP anycast, SNMPv3, DNSSEC, RADIUS login and firmware upgrades, driven by NetBox data and run as
+  an Argo Workflow.
+- Maintain the configuration of these services in the deployment definitions (NetBox) and Argo Workflows.
+- Co-manage the internal network on Juniper SRX (chassis cluster) and EX: VLANs, VPN, RADIUS login, SNMP
+  monitoring and automatic configuration backups to Git on every commit.
+- Wrote the build, deployment and configuration documentation for these services and obtained the JNCIA-SEC and
+  JNCIS-SEC certifications.
+
 ## IP-SECURITY B.V.
 
-Zwijndrecht, Netherlands · 2025 FEB - 2025 JUN
+Zwijndrecht, Netherlands · 2025 FEB - 2025 NOV
 
 ### Network Engineer
 
-- Juniper
+- Juniper SRX
+- Juniper EX
+- Juniper Mist
+- BGP
 - Fortinet
 - Palo Alto
+- Infoblox
+- Observium
+- Splunk On-Call
+- PowerShell
+- Python
+- Ansible
+
+Network engineer at a managed network and security service provider. Responsible for the management, monitoring
+and changes of customer firewalls, switches and wireless networks, and for automating recurring work around
+network rollouts, documentation and on-call.
+
+- Managed Juniper SRX, Fortinet and Palo Alto firewalls and Juniper EX switching for multiple customers, including
+  BGP routing, VPNs and security policies.
+- Supported the migration of an international customer from Cisco switching to Juniper Mist: wrote tooling that
+  converts existing Cisco configurations into Mist templates and site variables, and a PowerShell module on the
+  Mist API to roll these out per site.
+- Rebuilt the IP planning tool used for new sites, which generates the subnet plan and the import files for
+  Infoblox, Cisco ISE and Mist in one run.
+- Built a documentation generator that collects the configuration of Juniper SRX firewalls over SSH and produces a
+  complete Word document per firewall.
+- Automated the on-call setup in Splunk On-Call (teams, rotations, escalation policies) with a PowerShell module
+  and a Power Platform custom connector, and linked monitoring data from Observium.
+- Wrote compliance checks that validate firewall configurations in bulk, for example on inactive loopback filters.
+- Obtained the JNCIA-Junos and JNCIA-MistAI certifications.
 
 ## OFFICEGRIP B.V.
 
