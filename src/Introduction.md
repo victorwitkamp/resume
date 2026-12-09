@@ -4,5 +4,6 @@ networking solutions with Juniper and Fortinet technologies. Proven track record
 solutions, managing complex network environments, and leading security incident response initiatives.
 
 Core expertise includes network infrastructure design, virtualization (VMware vSphere, Nutanix), cloud automation
-with Azure and Power Platform, PowerShell scripting, and enterprise security solutions. Currently certified in Juniper Networks (JNCIA-Junos),
-Microsoft Power Platform Development (PL-400), and Microsoft 365 Fundamentals.
+with Azure and Power Platform, PowerShell scripting, and enterprise security solutions. Currently
+certified in Juniper Networks (JNCIA-Junos), Microsoft Power Platform Development (PL-400), and Microsoft 365
+Fundamentals.
