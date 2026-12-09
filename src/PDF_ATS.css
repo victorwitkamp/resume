@@ -112,6 +112,23 @@ img {
     display: none;
 }
 
+body > figure {
+    display: block;
+    margin: 0 0 8pt;
+    text-align: center;
+}
+
+body > figure img {
+    border-radius: 50%;
+    display: inline-block;
+    height: 84pt;
+    width: 84pt;
+}
+
+body > figure figcaption {
+    display: none;
+}
+
 #certifications > section.level3 {
     break-inside: avoid;
     min-height: 38pt;
