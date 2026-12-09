@@ -118,7 +118,9 @@ Rotterdam, Netherlands · 2017 JUN - 2022 APR
 
 ### System and Network Administrator
 
-- VMware
+- VMware vSphere
+- VMware ESXi
+- VMware vCenter
 - Windows Server
 - IIS Web Server
 - SonicWall
@@ -131,7 +133,9 @@ Implementations (on-site or remote) of various Consilium products. These product
 at the customer's location, in most cases. Supporting customers with questions about the use of software or its
 implementation. In addition, I provide the infrastructure within the company for the various departments
 (including Projects & Support and Development), I test the quality of software, I provide advice to improve the
-software and I provide the development environments for the developers.
+software and I provide the development environments for the developers. This infrastructure is virtualized on
+VMware vSphere: ESXi hosts managed through vCenter, running the Windows Server virtual machines for the internal
+systems and the development and test environments.
 
 ## PROCLASS BV
 
